@@ -1,0 +1,245 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --peach: #fff0e7;
+  --pink: #ffe2ed;
+  --lavender: #eee8ff;
+  --purple: #9b83d7;
+  --dark: #51435f;
+  --sage: #e8f3df;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #fffaf7;
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: white;
+  box-shadow: 0 3px 18px #e9dce550;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+  color: #8e73c9;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #ef9cb8;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 700;
+}
+
+nav a:hover {
+  color: var(--purple);
+}
+
+.menu-button {
+  display: none;
+}
+
+main {
+  max-width: 1150px;
+  margin: auto;
+  padding: 35px 25px;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #ffe9df, #eee7ff);
+  border-radius: 30px;
+  padding: 55px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px #d9c8e833;
+}
+
+.eyebrow,
+.welcome-text > p:first-child {
+  color: #a17dc7;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.welcome h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.15;
+  margin: 15px 0;
+  color: #69548b;
+}
+
+.welcome-text > p {
+  margin-bottom: 12px;
+}
+
+.primary-button,
+.button {
+  display: inline-block;
+  background: #987bd1;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 15px;
+  margin-top: 20px;
+  text-decoration: none;
+  font-weight: 900;
+  box-shadow: 0 5px 15px #987bd155;
+  transition: .3s;
+}
+
+.button:hover,
+.primary-button:hover {
+  transform: translateY(-4px);
+}
+
+.mascot {
+  text-align: center;
+  min-width: 180px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.mascot-placeholder {
+  font-size: 110px;
+  filter: drop-shadow(0 8px 8px #c9a9bd66);
+}
+
+.mascot h3 {
+  color: #8e73c9;
+}
+
+section:not(.welcome) {
+  margin-top: 40px;
+}
+
+section h2 {
+  color: #705b91;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+#goalList {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+#goalList p {
+  background: white;
+  padding: 23px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #e7d9e555;
+  font-weight: 800;
+  border: 1px solid #f5e8f1;
+}
+
+#planner,
+#progress {
+  background: white;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 5px 20px #e7d9e555;
+}
+
+.progress-track {
+  height: 15px;
+  background: #eee8ff;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.progress-track div {
+  width: 0%;
+  height: 100%;
+  background: #a68cde;
+  border-radius: 30px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #eee8ff;
+  color: #76638f;
+  font-weight: 800;
+  margin-top: 50px;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 15px 5%;
+    flex-wrap: wrap;
+  }
+
+  .menu-button {
+    display: block;
+    background: #eee8ff;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-size: 20px;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    padding: 20px 0 5px;
+    gap: 15px;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  main {
+    padding: 20px 15px;
+  }
+
+  .welcome {
+    padding: 30px 22px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mascot-placeholder {
+    font-size: 85px;
+  }
+
+  #goalList {
+    grid-template-columns: 1fr;
+  }
+}
